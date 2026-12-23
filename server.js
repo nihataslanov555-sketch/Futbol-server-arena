@@ -11,12 +11,18 @@ const io = new Server(httpServer, {
   transports: ["websocket", "polling"]
 });
 
-app.get("/", (_req, res) => res.json({
-  name: "Futbol Arena 3D Multiplayer Server",
-  status: "online",
-  mode: "1v1",
-  rooms: rooms.size
-}));
+const path = require("path");
+
+app.use(express.static(__dirname));
+
+app.get("/", (_req, res) => {
+  res.sendFile(path.join(__dirname, "futbol_arena_3d_v2.html"));
+});
+  
+  
+  
+  
+
 app.get("/health", (_req, res) => res.json({ ok: true, uptime: process.uptime() }));
 
 const rooms = new Map();
