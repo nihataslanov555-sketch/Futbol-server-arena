@@ -1,0 +1,18 @@
+{
+  "name": "futbol-arena-multiplayer-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Futbol Arena 3D \u00fc\u00e7\u00fcn \u00f6z\u00fcm\u00fcz\u00fcn qurdu\u011fumuz 1v1 multiplayer serveri",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}
