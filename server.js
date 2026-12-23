@@ -16,7 +16,7 @@ const path = require("path");
 app.use(express.static(__dirname));
 
 app.get("/", (_req, res) => {
-  res.sendFile(path.join(__dirname, "futbol_arena_3d_v2.html"));
+  res.sendFile(path.join(__dirname, "futbol_arena_3d_v5(1).html"));
 });
   
   
